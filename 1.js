@@ -11,4 +11,4 @@ function countVowels(word) {
   return count;
 }
 
-console.log(countVowels(word)); // Output: 2
+console.log(countVowels(word));
